@@ -1,4 +1,24 @@
-Programmers' Battle 
+Programmers’ Battle (FYP-PB)
+
+Programmers’ Battle is an interactive, competitive programming game developed as a Final Year Project (FYP) with the aim of enhancing problem-solving skills, logical thinking, and coding proficiency in an engaging and gamified environment. The project is designed to support collaborative learning and international academic exchange, aligning well with the objectives of the Erasmus program.
+
+The platform allows players to compete in real-time coding challenges, analyze performance through detailed analytics, and improve their programming skills through continuous feedback. By combining education and entertainment, Programmers’ Battle encourages active learning and healthy competition among students from diverse academic and cultural backgrounds.
+
+Key Features:
+
+🎮 Multiplayer competitive coding environment
+
+📊 Analytics dashboard for performance evaluation
+
+🧠 Problem-solving and logic-based challenges
+
+🌍 Supports collaborative and cross-cultural learning
+
+🎓 Educational focus aligned with higher education curricula
+
+Media & Demonstration
+
+📷 Screenshots and UI previews are included below:
 
 <img width="856" height="1800" alt="image" src="https://github.com/user-attachments/assets/889bc8b8-715d-4e8c-baf5-9f10b9a0362b" />
 <img width="596" height="307" alt="image" src="https://github.com/user-attachments/assets/65570923-e519-479c-8484-11de6d03afef" />
